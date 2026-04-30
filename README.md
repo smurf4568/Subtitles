@@ -1,6 +1,6 @@
 # Live Subtitles Overlay
 
-This project is a starter for adding live subtitles on top of browser-based streaming video such as BBC iPlayer or ITVX.
+Don't you just hate it when that video doesn't have subtitles?  Well, now you can create subtitles in real time over a video feed in Chrome using this handly plugin.
 
 It uses a Chromium extension to:
 
