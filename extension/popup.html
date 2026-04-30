@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Live Subtitles</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <div class="popup-header">
+        <div class="popup-kicker">Live Subtitles</div>
+        <h1>Overlay Settings</h1>
+      </div>
+
+      <button id="toggle-session" class="toggle-button" type="button">Start Live Subtitles</button>
+
+      <form id="settings-form" class="popup-form">
+        <label class="field">
+          <span>Server URL</span>
+          <input id="serverUrl" name="serverUrl" type="text" spellcheck="false" placeholder="ws://127.0.0.1:8765">
+        </label>
+
+        <div class="field-grid">
+          <label class="field">
+            <span>Source Language</span>
+            <input id="sourceLanguage" name="sourceLanguage" type="text" placeholder="en">
+          </label>
+
+          <label class="field">
+            <span>Target Language</span>
+            <input id="targetLanguage" name="targetLanguage" type="text" placeholder="es">
+          </label>
+        </div>
+
+        <div class="field-grid">
+          <label class="field">
+            <span>Overlay Position</span>
+            <select id="overlayPosition" name="overlayPosition">
+              <option value="bottom">Bottom</option>
+              <option value="top">Top</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Caption Scale</span>
+            <input id="captionScale" name="captionScale" type="range" min="0.8" max="1.6" step="0.1">
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Playback Delay (seconds)</span>
+          <input id="playbackDelaySeconds" name="playbackDelaySeconds" type="number" min="0" max="10" step="0.5">
+        </label>
+
+        <div class="popup-footer">
+          <output id="status" class="status" aria-live="polite"></output>
+          <button type="submit">Save Settings</button>
+        </div>
+      </form>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
